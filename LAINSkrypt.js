@@ -14,28 +14,28 @@ hasloTekst.addEventListener('input', function(){
         odpowiedz.textContent = "hej..."
     }
     else if (haslo === "co u ciebie?"||haslo === "co tam?"){
-        odpowiedz.textContent = "normalnie mowi sie 'wow dobra robota' jak ktos pokazuje cos nad czym ciezko pracowal... nie 'o boze co ty jej zrobiles!?'..."
+        odpowiedz.textContent = "oceniam moj stan na 8,3/10..."
     }
     else if (haslo === "opowiedz mi zart"){
-        odpowiedz.innerText = "puk puk...\nkto tam...?\ndrzewo...\nha ha ha..."
+        odpowiedz.innerText = "przychodzi drzewo do lekarza...\na lekarz...\ntez drzewo...\nha ha ha..."
     }
     else if (haslo === "zle ci z oczu patrzy"){
         odpowiedz.textContent = "mam zabojczo przystojne spojrzenie..."
     }
     else if (haslo === "ladna dzis pogoda"){
-        odpowiedz.textContent = "zalezy dla kogo..."
+        odpowiedz.textContent = "faktycznie..."
     }
     else if (haslo === "pomoz nam"){
         odpowiedz.textContent = "przeciez to robie..."
     }
     else if (haslo === "pa"||haslo === "oki to pa"){
-        odpowiedz.textContent = "no chyba nie..."
+        odpowiedz.textContent = ":("
     }
     else if (haslo === "edith muller"){
         odpowiedz.textContent = "jak dlugo jeszcze chcesz to ciagnac...?"
     }
     else if (haslo === "edmund james kelly"||haslo === "eddie"){
-        odpowiedz.textContent = "naprawde nie chce mi sie ciebie ratowac..."
+        odpowiedz.textContent = "taki jak wczesniej... co to w ogole znaczy...?"
     }
     else if  (haslo === "mika stein"){
         odpowiedz.textContent = "biedne dziecko... sed nunc bene est..."
@@ -44,25 +44,25 @@ hasloTekst.addEventListener('input', function(){
         odpowiedz.textContent = "milo mi ze podoba ci sie prezent od Miki..."
     }
     else if (haslo === "ingrid hoffman"){
-        odpowiedz.textContent = "teraz przyszla kolej na ciebie..."
+        odpowiedz.textContent = "jeszcze sie zgodzisz..."
     }
     else if (haslo === "wolfgang schneider"){
         odpowiedz.textContent = "ciesze sie ze polubiles sie z mika..."
     }
     else if (haslo === "alina sorge"){
-        odpowiedz.textContent = "nie wciagaj mnie w klotnie z twoja druga osobowoscia ok...?"
+        odpowiedz.textContent = "zastanowie sie za 100 lat... moze 200..."
     }
      else if (haslo === "liliana sorge"){
         odpowiedz.textContent = "pomoge ci... obiecuje..."
     }
     else if (haslo === "arnold shluter"){
-        odpowiedz.textContent = "...czy wiesz gdzie jest twoja siostra...?"
+        odpowiedz.textContent = "pa..."
     }
     else if (haslo === "helga schneider"){
         odpowiedz.textContent = "kochana siostra... szuka braciszka... sine me adiuvare..."
     }
     else if (haslo === "johann kruger"){
-        odpowiedz.textContent = "dzieki tobie w koncu beda szczesliwi... pospiesz sie..."
+        odpowiedz.textContent = "pospiesz sie... pospiesz sie... pospiesz sie..."
     }
     else if (haslo === "franz"||haslo === "franz stein"){
         odpowiedz.textContent = "to z litosci... w wiekszosci..."
@@ -77,13 +77,19 @@ hasloTekst.addEventListener('input', function(){
         odpowiedz.textContent = "nie martw sie... juz jestes bezpieczna... pauper hedum..."
     }
     else if (haslo === "wilhelm wegscheider"||haslo === "ronald wegscheider"){
-        odpowiedz.textContent = "nie idz tam... to nie jest tego warte..."
+        odpowiedz.textContent = "jak grochem o sciane..."
     }
     else if (haslo === "clara brant"){
         odpowiedz.textContent = "juz spokojnie... mozesz spac pod lozkiem..."
     }
     else if (haslo === "fred backer"){
         odpowiedz.textContent = "w koncu mi sie do czegos przydasz..."
+    }
+    else if (haslo === "heinrich abeln"){
+        odpowiedz.innerText = "..."
+    }
+    else if (haslo === "ernst stein"){
+        odpowiedz.textContent = "hmmm... dawno o nim nie slyszalem..."
     }
     else if (haslo === "anika herrmann"||haslo === "jorg meier"||haslo === "erik neumann"||haslo === "karoline weber"||haslo === "berthold dietrich"||haslo === "lotte koch"||haslo === "sigrid kohler"||haslo === "jule kraus"||haslo === "theo kuhn"){
         odpowiedz.textContent = "prosili bym podziekowal Ingrid i Wolfgangowi za pomoc..."
@@ -112,6 +118,9 @@ hasloTekst.addEventListener('input', function(){
     else if (haslo === "wypadek"||haslo === "ewakuacja"||haslo === "wyciek gazu"){
         odpowiedz.textContent = "Aliquid mihi faciendum erat... Eos pati videre non poteram..."
     }
+    else if (haslo === "niesmiertelnosc"){
+        odpowiedz.textContent = "in aeternum familia erimus..."
+    }
     else if (haslo === "ewikgeisstadt"){
         odpowiedz.textContent = "miasto wiecznosci...? co za ironia..."
     }
@@ -122,7 +131,7 @@ hasloTekst.addEventListener('input', function(){
         odpowiedz.textContent = "dlugo im to zajelo..."
     }
     else if (haslo === "menel"){
-        odpowiedz.textContent = "ktory...? bo w tym momencie jest ich tutaj trzech..."
+        odpowiedz.textContent = "ktory...? bo w tym momencie jest ich tutaj dwoch..."
     }
     else if (haslo === "wielki brat patrzy"){
         odpowiedz.textContent = "< .<"
@@ -221,7 +230,7 @@ hasloTekst.addEventListener('input', function(){
         odpowiedz.textContent = "4/10"
     }
     else if (haslo === "kogo lubisz najbardziej?"){
-        odpowiedz.innerText = "nie mam faworytow... to nie mile i nie sprawiedliwe...\n\nMike..."
+        odpowiedz.innerText = "nie mam faworytow... to nie mile i nie sprawiedliwe...\n...Mike..."
     }
     else if (haslo === "buziaczek"){
         samgang.style.display = "";
